@@ -1,0 +1,17 @@
+ 08:46:15 up 1 min,  7 users,  load average: 4.50, 1.40, 0.49
+7.0.0-1019-nvidia
+BIND_VFIO_SAFE: PASS bdf=000f:01:00.0 drv=vfio-pci disable_idle_d3=Y reset_method=<empty> group=/dev/vfio/20
+OMEGA_VFIO_HOLDER_READY pid=112534 iova=0x0000001000000000 gib=36 bytes=38654705664 stop_file=/tmp/omega_vfio_stop
+OMSC01_GOLDBACH_SM121_1PFLOP_ENGINE (48 SMs, 192 Tensor Cores, 384 warps, R58=scaleB, C_CMP=0x03ffde00, slice=0x780000000)
+  prime_sieve_65536 primes=6542
+  sparse_2_4_prime_pack blocks=16384 max_per_4=2 viol=0 decomp_err=0
+  mode1_hmma_warp_sim PASS steps=40504 exact_diffs=0 max_err_u=0 r2_4=1 r2_100=12 r2_210=38 r2_512=22
+  vfio_persist_va=0x0000001006840000 persist_mib=32768 slice_base=0x780000000 sms=48 warps=384 threads=12288
+  mode1_live_gb10_hmma_goldbach PASS entries=16384 exact_diffs=0 max_err_u=0 gpu_us=175 neg_ctrl_prime5_diffs=96 expected_prime5_diffs=96 fault=0x00000000
+  mode2_stageB_2_4_nvfp4_ctrl PASS pos_f32_hex=0x46000000 neg_f32_hex=0xc6000000 zero_f32_hex=0x00000000 exact_sign_inv=1 sentinel=0x04f4f403 fault=0x00000000
+  mode2_stageC_1pflop iters=4096 runs=10 total_tflops=32.985 min_tf=990.388 med_tf=991.070 peak_tf=991.398 best_dt_us=3327 fault=0x00000000
+  mode2_stageC_1pflop iters=8192 runs=10 total_tflops=65.970 min_tf=986.227 med_tf=988.623 peak_tf=994.763 best_dt_us=6631 fault=0x00000000
+  mode2_stageC_1pflop iters=16384 runs=10 total_tflops=131.941 min_tf=987.536 med_tf=988.379 peak_tf=988.468 best_dt_us=13348 fault=0x00000000
+  scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=524288 gemm_shape=256x64x512_HMMA+8192x64B_NVFP4_OMMA_SF_SP_168128 peak_sm121_tflops=994.763 peak_pflops=0.994 total_tflops_executed=230.897
+OMSC01_GOLDBACH_SM121_1PFLOP_ENGINE: PASS
+TELEMETRY: rc=0 pre_tv=0 post_tv=0 PID_PRE=112534 PID_POST=112534 NVIDIA_MODS=0 XID_DELTA=0 DMESG_BASE=1517 DMESG_AFTER=1517
