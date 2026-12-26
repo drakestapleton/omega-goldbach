@@ -64,4 +64,4 @@ omc < experiments/goldbach_r3/goldbach_8m_zero_subtract.om > /tmp/gb_r3 && chmod
 ## License & Author
 
 - **Author:** M. Drake Stapleton (ORCID [0009-0002-6890-7111](https://orcid.org/0009-0002-6890-7111))
-- **License:** `Apache-2.0 WITH LLVM-exception` (see [LICENSE](LICENSE) and [NOTICE](NOTICE)).
+- **License:** [MIT License](LICENSE) (see [LICENSE](LICENSE) and [NOTICE](NOTICE)).
