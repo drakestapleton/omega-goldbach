@@ -7,7 +7,7 @@ This repository collects the complete, standalone, zero-C / zero-CUDA / zero-Pyt
 
 > **Honest Scope:** Binary Goldbach itself remains an open conjecture. Every claim in this repository is scoped strictly to formally proved universal reduction/obstruction laws (`302` zero-sorry Lean 4 theorems, `50` broken-model negative controls), exact finite/frontier computational measurements, and live 48-SM GB10 silicon receipts (`3.89 PFLOP-seconds` cumulative verified Tensor Core execution, `XID_DELTA=0`).
 
-This repository mirrors the Goldbach track of [`omega-principia`](https://interplane.io/drakestapleton/omega-principia) so every paper, Lean proof, pure-`.om` engine, and hardware receipt is browsable and reproducible in one dedicated home while preserving canonical Owl Library of Liberty numbering.
+This repository mirrors the Goldbach track of [`omega-principia`](https://github.com/drakestapleton/omega-principia) so every paper, Lean proof, pure-`.om` engine, and hardware receipt is browsable and reproducible in one dedicated home while preserving canonical Owl Library of Liberty numbering.
 
 ---
 
